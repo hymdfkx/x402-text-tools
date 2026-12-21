@@ -12,6 +12,7 @@
     "@x402/express": "2.27.0",
     "@x402/extensions": "2.27.0",
     "express": "5.1.0",
+    "serverless-http": "^4.0.0",
     "viem": "2.57.2"
   }
 }
