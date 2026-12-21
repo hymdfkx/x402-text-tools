@@ -129,8 +129,9 @@ app.get("/", (_req, res) =>
   }),
 );
 
-if (process.env.VERCEL !== "1") {
-  const port = Number(process.env.PORT || 3000);
+import { fileURLToPath } from "node:url";
+const isDirectRun = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
+if (isDirectRun && process.env.VERCEL !== "1") {  const port = Number(process.env.PORT || 3000);
   app.listen(port, "127.0.0.1", () => console.log(`x402-text-tools listening on http://127.0.0.1:${port}`));
 }
 
